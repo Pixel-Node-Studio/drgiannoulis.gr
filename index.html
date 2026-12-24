@@ -9,27 +9,11 @@
     <meta property="og:description" content="Dr. Ioannis Giannoulis — Lecturer in Accounting and Finance at the Hellenic Mediterranean University. Teaching, research and publications.">
     <meta property="og:type" content="website">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2220%22 fill=%22%231e3a8a%22/><text x=%2250%22 y=%2270%22 font-size=%2256%22 font-family=%22Arial%22 font-weight=%22bold%22 text-anchor=%22middle%22 fill=%22%23fff%22>G</text></svg>">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://unpkg.com/feather-icons"></script>
-    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.js"></script>
-    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        navy: '#1a365d',
-                    },
-                    fontFamily: {
-                        sans: ['Lato', 'sans-serif'],
-                        serif: ['Georgia', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
+    <script src="assets/vendor/feather-icons@4.29.2/dist/feather.min.js"></script>
+    <script src="assets/vendor/aos@2.3.1/dist/aos.js"></script>
+    <link href="assets/vendor/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&display=swap');
+        @import url('assets/fonts/Lato.css');
 
         /* Smooth scrolling */
         html {
@@ -177,6 +161,7 @@
         /* animated/decorative elements must not widen the mobile layout */
         section, footer { overflow-x: clip; }
     </style>
+  <link rel="stylesheet" href="assets/tailwind.css">
 </head>
 <body class="bg-gray-50 font-sans text-gray-800">
 
@@ -751,7 +736,7 @@
           Pixel Node Studio
         </a>
       </p>
-      <p>&copy; 2026 Dr. Ioannis Giannoulis — Academic Portfolio. All rights reserved.</p>
+      <p>&copy; <span data-year>2026</span> Dr. Ioannis Giannoulis — Academic Portfolio. All rights reserved.</p>
     </div>
   </div>
 </footer>
@@ -827,5 +812,6 @@
         });
       </script>
 
+<script src="assets/consent.js" defer></script>
 </body>
 </html>
